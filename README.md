@@ -33,12 +33,18 @@ locally and already git-ignored.
 | `Packages/` | Package manifest (`manifest.json`) |
 | `ProjectSettings/` | Unity project settings |
 
+## Documentation
+
+All project documentation lives in **[`docs/`](docs/README.md)**:
+
+- **Product docs** — [Vision & Scope](docs/product/vision-and-scope.md), [Game Design Document](docs/product/game-design-document.md), [Requirements](docs/product/requirements.md), [Technical Documentation](docs/product/technical-documentation.md)
+- **Process docs** — [Development Plan](docs/process/development-plan.md), [Testing Plan](docs/process/testing-plan.md), [Meeting Notes Template](docs/process/meeting-notes-template.md)
+
 ## How we track work
 
 - **Issues** — every bug, task and design question gets an issue. Use labels like `bug`, `feature`, `art`, `design`.
 - **Pull requests** — changes go through PRs so history stays readable.
-- **Milestones/Projects** — group issues into prototype milestones.
-- Longer design docs can live in a GitHub **wiki** or in `/Docs` here.
+- **Milestones/Projects** — group issues into prototype milestones (see the [Development Plan](docs/process/development-plan.md)).
 
 ## Conventions
 
@@ -48,7 +54,7 @@ locally and already git-ignored.
 
 ## TODO / known gaps
 
-- [ ] Game design document
+- [ ] Fill in [Vision & Scope](docs/product/vision-and-scope.md) (pitch, pillars, scope)
+- [ ] Fill in [GDD](docs/product/game-design-document.md) (scene purposes, NPC roles, input map)
 - [ ] Scene-by-scene walkthrough
-- [ ] Controls & input map documentation
-- [ ] Art pipeline notes (where sprites come from, naming rules)
+- [ ] Art pipeline notes ([Technical Documentation](docs/product/technical-documentation.md) → Conventions)
