@@ -40,3 +40,6 @@
 # OS junk
 .DS_Store
 Thumbs.db
+
+# Unity Version Control (Plastic SCM) local workspace metadata
+.plastic/

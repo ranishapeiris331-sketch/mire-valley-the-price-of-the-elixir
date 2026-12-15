@@ -1,3 +1,0 @@
-repository "gamePrototype/gamePrototype-v1@9072233994497@cloud"
-  path "/"
-    smartbranch "/main/Factory Test"
