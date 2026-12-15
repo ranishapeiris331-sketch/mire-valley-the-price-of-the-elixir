@@ -1,0 +1,18 @@
+# Unity meta files must keep exact line endings
+*.meta -text
+
+# Treat binary art/audio assets as binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.psd binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.fbx binary
+*.ttf binary
+*.unity binary
+*.prefab binary
+*.asset binary
+*.scenetemplate binary
