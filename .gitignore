@@ -43,3 +43,7 @@ Thumbs.db
 
 # Unity Version Control (Plastic SCM) local workspace metadata
 .plastic/
+
+# IDE / editor config (local only)
+.vscode/
+.vsconfig
