@@ -1,60 +1,47 @@
-# Mire Valley – The Price of the Elixir
+# 🌾 Mire Valley — The Price of the Elixir
 
-A 2D narrative/adventure game prototype built in **Unity 6000.6.6f1**.
+<p align="center">
+  <img src="Assets/Art/Level2_GlintWorks.gif" alt="Glintworks level gameplay" width="720">
+</p>
 
-> ⚠️ This is an early prototype. Systems and content change frequently.
+A **2D narrative adventure** built in Unity, set across the connected spaces of a
+town sustained by a mysterious elixir — the Elixarium, the Factory, the
+Glintworks, the Front Office and the Control Chamber — and the people caught in
+it: Alchemist Mira, Ember, Foreman Brask, Glint, the Old Tinker and the Pipefitter.
 
-## Overview
+> **Status:** early prototype — core traversal, dialogue and scene-flow systems
+> are playable across 5 scenes.
 
-<!-- Fill in: one-paragraph pitch of the game. -->
+## Tech
 
-Explore the mire — the Elixarium, the Factory, Glintworks and the Control Chamber —
-meet its residents (Mira the alchemist, Ember, Brask, Glint, the Old Tinker…)
-and uncover the price of the elixir.
-
-## Getting started
-
-1. Install **Unity 6000.6.6f1** (exact version matters — use Unity Hub).
-2. Clone this repo, then open the project folder via Unity Hub → *Add*.
-3. Open a scene from `Assets/Scenes/` and press Play.
-
-Never commit the `Library/`, `Temp/` or `Logs/` folders — they are generated
-locally and already git-ignored.
-
-## Project layout
-
-| Path | What lives there |
+| | |
 |---|---|
-| `Assets/Scenes/` | Scenes (ControlChamber, Factory, Elixarium, FrontOffice, Glintworks) |
-| `Assets/Scripts/` | Gameplay C# (PlayerController, NPC, Interactable, SceneExit, SpeechBubble, ScreenFader, …) |
-| `Assets/Art/` | Backgrounds and art |
-| `Assets/Prefabs/` | Reusable GameObjects |
-| `Assets/Settings/` | Unity settings assets |
-| `Packages/` | Package manifest (`manifest.json`) |
-| `ProjectSettings/` | Unity project settings |
+| **Engine** | Unity 6000.6.6f1 |
+| **Language** | C# |
+| **Genre** | 2D narrative adventure / exploration |
+| **Version control** | Git + Unity Version Control |
 
-## Documentation
+## Systems implemented
 
-All project documentation lives in **[`docs/`](docs/README.md)**:
+- **Player & camera** — character controller (`PlayerController`) with smooth follow camera (`CameraFollow`)
+- **NPC interaction** — interactable system (`Interactable`, `NPC`) with in-world **speech-bubble dialogue** (`SpeechBubble`)
+- **Scene flow** — exits with fade transitions (`SceneExit`, `ScreenFader`) and **directional spawn points** — the player enters each scene from the correct side (`PlayerSpawnPoint`)
+- **Atmosphere** — parallax drifting background layers (`DriftingLayer`), hand-drawn backdrops per location
+- **Data-driven scene layout** (`LevelLayout`)
 
-- **Product docs** — [Vision & Scope](docs/product/vision-and-scope.md), [Game Design Document](docs/product/game-design-document.md), [Requirements](docs/product/requirements.md), [Technical Documentation](docs/product/technical-documentation.md)
-- **Process docs** — [Development Plan](docs/process/development-plan.md), [Testing Plan](docs/process/testing-plan.md), [Meeting Notes Template](docs/process/meeting-notes-template.md)
+## Screenshots
 
-## How we track work
+<p align="center">
+  <img src="Assets/Elixarium_Backdrop.png" alt="Elixarium" width="420">
+  <img src="Assets/Factory_Backdrop.png" alt="Factory" width="420">
+</p>
 
-- **Issues** — every bug, task and design question gets an issue. Use labels like `bug`, `feature`, `art`, `design`.
-- **Pull requests** — changes go through PRs so history stays readable.
-- **Milestones/Projects** — group issues into prototype milestones (see the [Development Plan](docs/process/development-plan.md)).
+## Project documentation
 
-## Conventions
+Full design and technical documentation lives in [`docs/`](docs/README.md):
+vision & scope, game design document, requirements, technical reference,
+development plan and testing plan.
 
-- One feature/fix per branch: `feature/<name>`, `fix/<name>`.
-- Commit messages in present tense: "Add speech bubble to NPC dialogue".
-- Never rename or delete `.meta` files manually — Unity pairs them with assets.
+---
 
-## TODO / known gaps
-
-- [ ] Fill in [Vision & Scope](docs/product/vision-and-scope.md) (pitch, pillars, scope)
-- [ ] Fill in [GDD](docs/product/game-design-document.md) (scene purposes, NPC roles, input map)
-- [ ] Scene-by-scene walkthrough
-- [ ] Art pipeline notes ([Technical Documentation](docs/product/technical-documentation.md) → Conventions)
+*Personal prototype project. Code and assets in this repository are not licensed for reuse.*
